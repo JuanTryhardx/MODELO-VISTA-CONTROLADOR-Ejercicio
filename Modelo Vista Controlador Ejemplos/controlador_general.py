@@ -20,11 +20,3 @@ class Controlador:
             self.obj_inicio_sesion.mensaje_saludo_registrado()
         else: 
             self.obj_inicio_sesion.mensaje_saludo_noregistrado()
-            
-    def crear_nuevos_saludos(self):
-        
-            
-        
-        
-            
-    
